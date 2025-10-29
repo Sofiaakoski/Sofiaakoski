@@ -1,6 +1,6 @@
 # Hej, jag är Sofia! 👋  
 
-Jag är en systemstudent vid Örebro universitet med erfarenhet av både frontend och backend inom Java, C#, .NET, SQL, HTML och påbörjat eget projekt inom Flutter och Dart.
+Jag är en systemvetarstudent vid Örebro universitet med erfarenhet av både frontend och backend inom Java, C#, .NET, SQL, HTML, JavaScript och CSS, samt påbörjat eget projekt med Flutter och Dart.
 
 
 ## 🚀 CV-siten 
